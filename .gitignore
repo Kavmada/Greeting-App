@@ -1,0 +1,25 @@
+
+# Android Studio project files
+*.iml
+.idea/
+
+# Gradle files
+.gradle/
+**/build/
+
+# Local machine configuration
+local.properties
+
+# Android build output
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <!-- Scrollable Greeting App UI -->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="24dp">
+
+            <!-- Greeting App Image -->
+            <ImageView
+                android:id="@+id/ivGreetingLogo"
+                android:layout_width="170dp"
+                android:layout_height="170dp"
+                android:src="@drawable/greeting_bouquet"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/greeting_image_description"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Welcome Title -->
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/welcome_title"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:layout_marginBottom="30dp" />
+
+            <!-- Name Input -->
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/name_hint"
+                android:inputType="textPersonName"
+                android:textColor="#000000"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Greeting Button -->
+            <Button
+                android:id="@+id/btnGreet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/greet_button"
+                android:backgroundTint="@color/button_purple"
+                android:textColor="@color/button_text" />
+
+            <!-- Greeting Message -->
+            <TextView
+                android:id="@+id/tvGreeting"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="22sp"
+                android:textColor="@color/greeting_green"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginTop="30dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Fireworks Animation -->
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/fireworksAnimation"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        android:clickable="false"
+        android:focusable="false"
+        app:lottie_rawRes="@raw/fireworks"
+        app:lottie_autoPlay="false"
+        app:lottie_loop="false" />
+
+</FrameLayout>

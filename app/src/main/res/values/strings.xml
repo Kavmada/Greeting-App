@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Greeting App</string>
+    <string name="greeting_image_description">A colourful flower bouquet</string>
+    <string name="welcome_title">Welcome!</string>
+    <string name="name_hint">Enter your name</string>
+    <string name="greet_button">Say Hello</string>
+    <string name="empty_name_error">Please enter your name</string>
+</resources>
